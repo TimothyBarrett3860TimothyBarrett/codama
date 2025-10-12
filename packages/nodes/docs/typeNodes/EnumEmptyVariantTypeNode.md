@@ -25,3 +25,5 @@ Helper function that creates a `EnumEmptyVariantTypeNode` object from its name.
 ```ts
 const node = enumEmptyVariantTypeNode('myVariantName');
 ```
+
+<!-- Auto-update: 2025-10-12T12:50:31.792764 -->
